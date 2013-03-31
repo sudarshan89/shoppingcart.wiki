@@ -24,3 +24,4 @@ I will just re-iterate some of the key requirements
      _3 Quantity At $1 Price but the 4th is at the standard Sales Price_
 *  3) X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) 
     _1Kg Weight At .99 but 400gm is at standard Sales Price _
+*  4) Buy X get Y Free -- Buy 2 get 1 Free
