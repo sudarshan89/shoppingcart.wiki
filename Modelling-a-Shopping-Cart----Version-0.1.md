@@ -23,5 +23,4 @@ I will just re-iterate some of the key requirements
 *  2) X Quantity At Y Price -- three for a dollar (so what’s the price if I buy 4, or 5?)     
      _3 Quantity At $1 Price but the 4th is at the standard Sales Price_
 *  3) X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) 
-*    _1Kg Weight At .99 but 400gm is at standard Sales Price _
-*
+    _1Kg Weight At .99 but 400gm is at standard Sales Price _
