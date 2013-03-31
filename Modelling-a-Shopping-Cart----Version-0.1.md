@@ -1,0 +1,27 @@
+Complete kata available [Code Kata One - Supermarket Pricing](http://codekata.pragprog.com/2007/01/code_kata_one_s.html)
+
+A large number of solutions for you're reference available [available here](http://lmgtfy.com/?q=super+market+pricing+code+kata#)
+
+This is kind of version 0.1 , basically documenting my solution till date just to get some feedback and probably get some of you interested in forking out a shopping cart for yourselves.
+
+I will just re-iterate some of the key requirements
+
+* simple prices: this can of beans costs .65. Other things have more complex prices. For example:
+* three for a dollar (so what’s the price if I buy 4, or 5?)
+* .99/pound (so what does 4 ounces cost?)
+* buy two, get one free (so does the third item have a price?)
+
+## Key points I gathered in order to have a decent solution
+
+* Product should have a Sales Price distinct from its Purchase Price.
+
+* Sales Price gets affected based on the Offer currently available on the Product the Purchase Price always remains as is.
+
+**Types of Offers**
+
+1) Standard Offer -- simple prices: this can of beans costs .65. 
+2) X Quantity At Y Price -- three for a dollar (so what’s the price if I buy 4, or 5?) 
+  _3 Quantity At $1 Price but the 4th is at the standard Sales Price _
+3) X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) 
+  _1Kg Weight At .99 but 400gm is at standard Sales Price _
+ 
