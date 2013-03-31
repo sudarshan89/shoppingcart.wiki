@@ -4,7 +4,7 @@ Well the problem is a interesting one even though it has been solved a million t
 
 * Most solutions for this kata were theory only, for those who would like a jump start please fork
 * You get ready code to fork out and play around :)
-* You get a see a solution and poke fun at it ;)
+* You get a solution to poke fun at it ;)
 
 
 ## Why did i bother ?
