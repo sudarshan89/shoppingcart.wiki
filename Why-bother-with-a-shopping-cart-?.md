@@ -14,4 +14,4 @@ This is a small enough project with some business logic for me to test out TDD (
 
 Social coding, git hub is a platform where it is easy to solicit feedback.
 
-Learn how to use GitHub, I have a project on [DDD-CQRS Boot Strap](https://code.google.com/p/ddd-cqrs-base-project/), should i be moving it to GitHub this fork feature is a complete killer IMO
+Learn how to use GitHub, I have a project on [DDD-CQRS Boot Strap](https://code.google.com/p/ddd-cqrs-base-project/), should i be moving it to GitHub ?? this fork feature is a complete killer IMO
