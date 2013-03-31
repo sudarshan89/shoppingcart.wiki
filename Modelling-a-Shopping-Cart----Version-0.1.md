@@ -19,9 +19,9 @@ I will just re-iterate some of the key requirements
 
 **Types of Offers**
 
-1) Standard Offer -- simple prices: this can of beans costs .65. 
-2) X Quantity At Y Price -- three for a dollar (so what’s the price if I buy 4, or 5?) 
-   _3 Quantity At  Price but the 4th is at the standard Sales Price_
-3) X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) 
-   _1Kg Weight At .99 but 400gm is at standard Sales Price _
+1. 1) Standard Offer -- simple prices: this can of beans costs .65. 
+1. 2) X Quantity At Y Price -- three for a dollar (so what’s the price if I buy 4, or 5?) 
+1.    _3 Quantity At  Price but the 4th is at the standard Sales Price_
+1. 3) X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) 
+1.    _1Kg Weight At .99 but 400gm is at standard Sales Price _
  
