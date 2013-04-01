@@ -1,6 +1,6 @@
 Complete kata available [Code Kata One - Supermarket Pricing](http://codekata.pragprog.com/2007/01/code_kata_one_s.html)
 
-A large number of solutions for you're reference available [available here](http://lmgtfy.com/?q=super+market+pricing+code+kata#)
+A large number of solutions for you're reference [available here](http://lmgtfy.com/?q=super+market+pricing+code+kata#)
 
 This is kind of version 0.1 , basically documenting my solution till date just to get some feedback and probably get some of you interested in forking out a shopping cart for yourselves.
 
