@@ -13,6 +13,15 @@ I will just re-iterate some of the key requirements
 
 ## Key points I gathered in order to have a decent solution
 
+
+### My Solution
+
+
+My take on modelling the offers, we have 4 algorithms for offers, so each is represented by a class.
+
+
+
+
 * Product should have a Sales Price distinct from its Purchase Price.
 
 * Sales Price gets affected based on the Offer currently available on the Product the Purchase Price always remains as is.
