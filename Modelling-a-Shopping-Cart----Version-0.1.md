@@ -30,6 +30,5 @@ I will just re-iterate some of the key requirements
 
 Each of the above 4 offers represents a distinct algorithm and hence can be modeled using the [strategy pattern](http://en.wikipedia.org/wiki/Strategy_pattern) as below
 
-![Offers](http://s10.postimg.org/a8jnss8a1/offers.png)
-
+![Offers](http://s24.postimg.org/6zww1wkyd/offers.png)
 
