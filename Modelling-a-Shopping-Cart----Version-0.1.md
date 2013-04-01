@@ -39,6 +39,10 @@ The language to describe a shopping cart could sound something like the below
 
 Given the above requirement I came up with the following.
 
+![Cart Item](http://s15.postimg.org/z1asn7nyj/cartitem.png)
+
+
+
 
 
 ## What is yet to be done
@@ -47,8 +51,8 @@ Given the above requirement I came up with the following.
 
 * Can a product have more than 1 valid offer at any given time ?
 
-* Buy X get Y Free (of the different product) -- By two pants and get 1 shirt free ?
+* Buy X get Y Free (of the different product) -- Buy two pants and get 1 shirt free ?
 
 * Does this Unit class make any sense ?
 
-* 
+* A more detailed wiki ,probably with a better class diagram
