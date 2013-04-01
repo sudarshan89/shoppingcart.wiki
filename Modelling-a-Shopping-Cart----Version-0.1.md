@@ -13,15 +13,6 @@ I will just re-iterate some of the key requirements
 
 ## Key points I gathered in order to have a decent solution
 
-
-### My Solution
-
-
-My take on modelling the offers, we have 4 algorithms for offers, so each is represented by a class.
-
-
-
-
 * Product should have a Sales Price distinct from its Purchase Price.
 
 * Sales Price gets affected based on the Offer currently available on the Product the Purchase Price always remains as is.
@@ -34,3 +25,11 @@ My take on modelling the offers, we have 4 algorithms for offers, so each is rep
 *  3) X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) 
     _1Kg Weight At .99 but 400gm is at standard Sales Price _
 *  4) Buy X get Y Free -- Buy 2 get 1 Free
+
+### My take on modelling the offers, we have 4a algorithms for offers, so each is represented by a class.
+
+Each of the above 4 offers represents a distinct algorithm and hence can be modeled using the [strategy pattern](http://en.wikipedia.org/wiki/Strategy_pattern) as below
+
+![Offers](http://s10.postimg.org/a8jnss8a1/offers.png)
+
+
