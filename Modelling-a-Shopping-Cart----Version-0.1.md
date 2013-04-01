@@ -26,7 +26,7 @@ I will just re-iterate some of the key requirements
     _1Kg Weight At .99 but 400gm is at standard Sales Price _
 *  4) Buy X get Y Free (of the same product) -- Buy 2 get 1 Free (Not covered yet)
 
-### My take on modelling the offers, we have 4a algorithms for offers, so each is represented by a class.
+### My take on modelling the offers, we have four algorithms for offers, so each is represented by a class.
 
 Each of the above four offers represents a distinct algorithm and hence can be modeled using the [strategy pattern](http://en.wikipedia.org/wiki/Strategy_pattern) as below
 
@@ -34,15 +34,11 @@ Each of the above four offers represents a distinct algorithm and hence can be m
 
 The language to describe a shopping cart could sound something like the below
 
-> The shopping cart is a collection of cart Items, where each cart Item can be one or more quantities of a given product.
-
+> The shopping cart is a collection of cart Items, where each cart Item can have one or more quantities of a given product.
 
 Given the above requirement I came up with the following.
 
 ![Cart Item](http://s15.postimg.org/z1asn7nyj/cartitem.png)
-
-
-
 
 
 ## What is yet to be done
@@ -53,6 +49,6 @@ Given the above requirement I came up with the following.
 
 * Buy X get Y Free (of the different product) -- Buy two pants and get 1 shirt free ?
 
-* Does this Unit class make any sense ?
+* Does the Unit class make any sense ?
 
-* A more detailed wiki ,probably with a better class diagram
+* A more detailed wiki especially some additional documentation on how the Offer strategies work ,probably with a better class diagram (Will try to push out today)
