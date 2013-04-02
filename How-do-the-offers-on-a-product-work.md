@@ -6,9 +6,25 @@ CartItem ? -- Well looks like the below -- To me it represents a single item in 
 
 ![Shopping Cart](http://s7.postimg.org/4fv2a70zv/gucci_com_1.jpg)
 
+The product may have a offer associated with it (At present i am accounting for just one offer at any given point in time)
+
+So a cart item minimally must have the below
+
+* Quantity
+* Product
+
+**Standard Offer** -- simple prices: this can of beans costs .65
+Processing -- quantity * product price
+
+***
+
+**X Quantity At Y Price**  -- three for a dollar (so what’s the price if I buy 4, or 5?)
+Processing -- Split the single Cart Item into multiple Cart Items, taking the above example if the user purchased 5 quantity
+
+Product Wallet quantity purchased 3 at @ 0 (Offer Cost)
+Product Wallet quantity purchased 1 at @ 8 (Standard Cost)
+Product Wallet quantity purchased 1 at @ 8 (Standard Cost)
 
 
-Standard Offer -- simple prices: this can of beans costs .65
-2) X Quantity At Y Price -- three for a dollar (so what’s the price if I buy 4, or 5?)
 3 Quantity At $1 Price but the 4th is at the standard Sales Price
 3) X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) _1Kg Weight At .99 but 400gm is at standard Sales Price _
