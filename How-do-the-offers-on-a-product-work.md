@@ -14,16 +14,16 @@ So a cart item minimally must have the below
 * Product
 
 **Standard Offer** -- simple prices: this can of beans costs .65
-Processing -- quantity * product price
+> Processing -- quantity * product price
 
 ***
 
 **X Quantity At Y Price**  -- three for a dollar (so what’s the price if I buy 4, or 5?)
-Processing -- Split the single Cart Item into multiple Cart Items, taking the above example if the user purchased 5 quantity
+> Processing -- Split the single Cart Item into multiple Cart Items, taking the above example if the user purchased 5 quantity
 
-Product Wallet quantity purchased 3 at @ 0 (Offer Cost)
-Product Wallet quantity purchased 1 at @ 8 (Standard Cost)
-Product Wallet quantity purchased 1 at @ 8 (Standard Cost)
+> Product Wallet quantity purchased 3 at @ 0 (Offer Cost)
+> Product Wallet quantity purchased 1 at @ 8 (Standard Cost)
+> Product Wallet quantity purchased 1 at @ 8 (Standard Cost)
 
 
 3 Quantity At $1 Price but the 4th is at the standard Sales Price
