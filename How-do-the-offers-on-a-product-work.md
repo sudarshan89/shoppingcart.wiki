@@ -18,15 +18,20 @@ So a cart item minimally must have the below
 
 ***
 
-**X Quantity At Y Price**  -- three for a dollar (so what’s the price if I buy 4, or 5?)
-> Processing -- Split the single Cart Item into multiple Cart Items, taking the above example if the user purchased 5 quantity
+**X Quantity At Y Price**  -- three for $40 (so what’s the price if I buy 4, or 5?)
+> Processing -- Split the single Cart Item into 2 Cart Items, taking the example if the user purchased 10 quantity
 
-> Product Wallet quantity purchased 3 at @ $40 (Offer Cost)
-> Product Wallet quantity purchased 1 at @ $18 (Standard Cost)
+> One cart Item holding the quantity on which the offer price is levied and the other cart Item holding the quantity on which the standard price is levied
+
+> Product Wallet quantity purchased 9 at @ $40 for 3 so total cost 40*3 = $120 (Offer Cost)
 > Product Wallet quantity purchased 1 at @ $18 (Standard Cost)
 
 3) X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) _1Kg Weight At .99 but 400gm is at standard Sales Price _
 
-> Processing -- Again the same thing as above split the single Cart Item into multiple Cart Items.
+> Processing -- Again the same thing as above split the single Cart Item into 2 Cart Items.
+
 > Product Apples quantity purchased 1Kg at @ $30 (Offer Cost)
 > Product Wallet quantity purchased 400gm at @18 (Standard Cost)
+
+
+Sounds any good ? I have some test cases written up [here](https://github.com/sudarshan89/shoppingcart/blob/master/src/test/java/com/shoppingcart/domain/TestOfferPriceCalculator.java), do you think it covers most cases ? 
