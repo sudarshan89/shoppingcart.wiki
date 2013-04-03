@@ -1,4 +1,4 @@
-So right now, my idea on how to implement the strategies to have the different kinds of offers working looks like the following,
+So right now, this is how I plan to implement code for the different offers possible on a product
 
 First lets decide on some terminology or [Ubiquitous Language](http://martinfowler.com/bliki/UbiquitousLanguage.html) in DDD speak.
 
@@ -13,7 +13,9 @@ So a cart item minimally must have the below
 * Quantity
 * Product
 
-**Standard Offer** -- simple prices: this can of beans costs .65
+### The different kinds of offers possible on a product
+
+**Standard Offer** -- simple prices: A can of beans costs .65
 > Processing -- quantity * product price
 
 ***
@@ -26,7 +28,9 @@ So a cart item minimally must have the below
 > Product Wallet quantity purchased 9 at @ $40 for 3 so total cost 40*3 = $120 (Offer Cost)
 > Product Wallet quantity purchased 1 at @ $18 (Standard Cost)
 
-3) X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) _1Kg Weight At .99 but 400gm is at standard Sales Price _
+***
+
+ X Weight At Y -- .99/Kilo (so what does 1.4 Kg cost?) _1Kg Weight At .99 but 400gm is at standard Sales Price _
 
 > Processing -- Again the same thing as above split the single Cart Item into 2 Cart Items.
 
