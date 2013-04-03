@@ -25,8 +25,8 @@ So a cart item minimally must have the below
 
 > One cart Item holding the quantity on which the offer price is levied and the other cart Item holding the quantity on which the standard price is levied
 
-> Product Wallet quantity purchased 9 at @ $40 for 3 so total cost 40*3 = $120 (Offer Cost)
-> Product Wallet quantity purchased 1 at @ $18 (Standard Cost)
+* > Product Wallet quantity purchased 9 at @ 0 for 3 so total cost 40*3 = 20 (Offer Cost)
+* > Product Wallet quantity purchased 1 at @ 8 (Standard Cost)
 
 ***
 
@@ -34,8 +34,8 @@ So a cart item minimally must have the below
 
 > Processing -- Again the same thing as above split the single Cart Item into 2 Cart Items.
 
-> Product Apples quantity purchased 1Kg at @ $30 (Offer Cost)
-> Product Wallet quantity purchased 400gm at @18 (Standard Cost)
+* > Product Apples quantity purchased 1Kg at @ 0 (Offer Cost)
+* > Product Wallet quantity purchased 400gm at @18 (Standard Cost)
 
 
 Sounds any good ? I have some test cases written up [here](https://github.com/sudarshan89/shoppingcart/blob/master/src/test/java/com/shoppingcart/domain/TestOfferPriceCalculator.java), do you think it covers most cases ? 
