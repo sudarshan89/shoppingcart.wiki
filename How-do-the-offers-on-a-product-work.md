@@ -38,4 +38,4 @@ So a cart item minimally must have the below
 * > Product Wallet quantity purchased 400gm at @18 (Standard Cost)
 
 
-Sounds any good ? I have some test cases written up [here](https://github.com/sudarshan89/shoppingcart/blob/master/src/test/java/com/shoppingcart/domain/TestOfferPriceCalculator.java), do you think it covers most cases ? 
+Sounds any good ? I have some test cases written up [here](https://github.com/sudarshan89/shoppingcart/blob/master/src/test/java/com/shoppingcart/domain/TestOfferPriceCalculator.java), do you think it has reasonable coverage ? 
