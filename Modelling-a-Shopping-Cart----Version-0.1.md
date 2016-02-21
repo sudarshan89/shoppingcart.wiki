@@ -30,15 +30,7 @@ I will just re-iterate some of the key requirements
 
 Each of the above four offers represents a distinct algorithm and hence can be modeled using the [strategy pattern](http://en.wikipedia.org/wiki/Strategy_pattern) as below
 
-![Offers](http://s24.postimg.org/6zww1wkyd/offers.png)
-
-The language to describe a shopping cart could sound something like the below
-
-> The shopping cart is a collection of cart Items, where each cart Item can have one or more quantities of a given product.
-
-Given the above requirement I came up with the following.
-
-![Cart Item](http://s15.postimg.org/z1asn7nyj/cartitem.png)
+![Offers](https://github.com/sudarshan89/shoppingcart/blob/master/docs/offers_strategy.png)
 
 
 ## What is yet to be done
